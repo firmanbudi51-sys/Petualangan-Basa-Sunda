@@ -1,0 +1,6 @@
+{
+  "name": "Petualangan Basa Sunda",
+  "description": "Game edukasi interaktif 5 level untuk belajar Bahasa Sunda pemula: vokal é/e/eu, sapaan, undak usuk basa, percakapan, dongéng, dan aksara Sunda dengan panduan audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
